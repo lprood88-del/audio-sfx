@@ -1,0 +1,3 @@
+==== Старт скрипта ==== 
+Текущая папка: C:\Users\Lorcina\Desktop\Новая папка 
+Найден git version 2.51.0.windows.1 
